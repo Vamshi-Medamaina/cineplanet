@@ -1,12 +1,25 @@
-# React + Vite
+# 🎬 CinePlanet
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**CinePlanet** is a React-based movie search application integrated with [Appwrite](https://appwrite.io/) for backend services. It allows users to search for movies, view basic details, and experience a clean and responsive user interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🔍 Movie search functionality
+- 🎨 Responsive and clean UI
+- ⚙️ Backend powered by Appwrite Database
+- 🖼️ Uses placeholder images and fallback for missing posters
+- ⚡ Built using Vite for fast development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+| Frontend  | Backend    | Tools     |
+|-----------|------------|-----------|
+| React     | Appwrite   | Vite      |
+| Tailwind CSS | Appwrite Database | Git/GitHub |
+
+---
+
